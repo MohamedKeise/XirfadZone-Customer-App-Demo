@@ -1,0 +1,11 @@
+{
+  "cli": {
+    "version": ">= 3.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "apk": {
+      "android": { "buildType": "apk" }
+    }
+  }
+}
